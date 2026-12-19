@@ -28,6 +28,9 @@
     "name": "Super Servido",
     "version": "7.7.3.11",
     "url": "https://github.com/boxxml/QkFTRUZMSVg/raw/refs/heads/main/addons/repository.superservidorbrazuca.zip",
+    "access": "private",
+    "password_salt": "a9144e16d929ac4385efe295ec434520",
+    "password_hash": "6d87910b36456673a4c30686f0ce01bd4cee3da10b9f76263baba74f7dc38a19",
     "icon": "https://github.com/boxxml/QkFTRUZMSVg/blob/main/addons/icon.png?raw=true"
   }
 ]
