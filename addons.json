@@ -5,7 +5,8 @@
     "version": "0.1.114",
     "url": {
       "android_arm": "https://www.mediafire.com/file/86ofx2xwkrq1g06/plugin.video.elementum-Android32.zip",
-      "windows_x86_64": "https://www.mediafire.com/file/8ygzn9r0jsb4dv4/plugin.video.elementum-Windows64.zip"
+      "windows_x86_64": "https://www.mediafire.com/file/8ygzn9r0jsb4dv4/plugin.video.elementum-Windows64.zip",
+      "android_arm64": "https://www.mediafire.com/file/6f1llb2nmyalvnm/plugin.video.elementum-Android64.zip"
     },
     "category": "Filmes Series",
     "repository": "Repositório Flixbox",
