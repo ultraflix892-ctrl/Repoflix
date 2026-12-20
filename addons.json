@@ -1,10 +1,31 @@
-{
-  "_qf_format": "qf-aes-v2",
-  "cipher": "AES-256-CBC+HMAC-SHA256",
-  "kdf": "PBKDF2-HMAC-SHA256",
-  "iterations": 310000,
-  "salt": "vBGV1Ibv5Ql2CDZeRar6Sw==",
-  "iv": "pXD6CBfzjfTey2uTeWxE3A==",
-  "ciphertext": "v8P4tk8nhnvIEtcmOx4w+S+Tcc3gceTbDAlRj78EY7eRNaaFw5A6Li+3YR2GWntDcQkjuL4wMKIZtS0tDIXyuA5xXMLSQmD/VgZP8w6gvsLZFBmVJkt3Id6E4piOI0kuywdICZRWkq+u4BpRXrAixAWJM8SUz0jMjpwJSAqKUzLRnHfHXM2rQTGP6Yoc9aia/G88xm0mRq3M1mbFCJqGrrm9hIufJdVuCZ1Rm2hPmvtwCMO30Q8JCbUGkpmiXTlr+9Ris16F8sSprl6zUk6T+mmVBiv+aMIvlVaqR6Wa8C5d/XPvEGtiR6hl2rS64tNgTLLBiM387JYU7g1Owmminr3WjwlPUfIlBNEzfXjDURvoZm5IM3Jb+7clBZb/USeHOfW7S1iQ5Da/caqVNwjTAEaQ14e/Rt0tJChNUIe9GmFGvnRTcOUM4exaE5o/ajoohckXBzgqebgpDm0ajTigrpLDFzjKnPhEt3XsrWPPljDA2fAssTqgOguGki2AW4J4AQ9JFfDzF7hcTWiBhbpeJgge/urwCitL6+N1wGUgdN9NDqTF7BwPyQQRnxCUE5g+7vI+nn2oC5xnLuY4kEvcU/0eGAtD/BZZhbg66ioihy/XfKqqrJZaSUjyBsYxTKqbFiX8xJOHM2P/W1BYuuERlskbRmes06MMn0Cu5qJgykRMjzJt8OgVyRITNLcmgEhIGcdSzKl1YXr5fIcnQJwnDm4xGin/QJmfNnQDxpi3fBlGsMmuAUQhfvhruhd4LBVo6IDtFeEddMAxr4Kxjnx8u8WCgqkWU1YsUIN48shlceTbm4mpJ2VntrdW9YdwfT/T2kDu4+1Jk3/EatHB6X54nWVVPNwnx5+wBvVQI4iWMPtdVsgB+0biUVvpQPkJwvZ/kSmJ/8pMIGAeEvoy7IjkvtR1k1INUC3lj/wDqSrqbsOwqF8lhA0kPZ+j5aybl1ZBufY3YPI7198uZ8EpG7tcVodW2Y10BENYkvfsefv2xmGn3zvOnYQW3ep4eDtHhUz8eFKjCSUE5Vi+hvGzE17cwzSM2f44HQPvFb9/BEJ1kKE0QFaEwSveHatv9ANJJwcP0VET8/4hbnbrI1ukYBqrROyDgFJ1yks8Fm8h7Ra5E3VtnZP14xCGwibgm8LHpqA4EeT1lW5yrHNYFd1d9MvnehCnWNQNe02YEExC96mFFytI06DmgdHXGcVpixS1Ex74g6UoCwW9DM0IE6zs9ksF39ZC4zdXbmUakqbn88xgpWFHQdHOP125SQ7pP9tWbAabuXQKY7FUMw6ib2yzOIUIccb7Ttnkeii6UB4rfwf109RDDo2gR/KyuzofkG0mA/MwsCxEarF2pPZoxTS8IgHnhu79olA3a1RWy2jrBBPztIGhBLtjacpMMT903fPX7qOesGfiUkwQkhJuqzkxVzXBnN4T74cz4OE1qKVgnAELoqjJacRe5XFeLAPIC3SnZvOFD/kCpI5lR1/WCY0lxcvWK33pLKG8Yro+tsI1HnhVcOJD5lF5GKZ8lVBdANhZJ+1oVtO4aXF6e5xSXdu41IP6DaZNYwoYDmcPcLHAkwyEpnqnkqNMeg3/Z4DmpfE1HHNkKjX3hgZ1035b8ilNkDERfcsp6ViMOns8NcU030gPFNac4RoTQlaXGCr3nYmFXACp1EkdTr4/WRu7a02tN5U+VyP0V0yRd+vzeYCkZ+uJZSscwyJ42NDdtnGCnO+OIVQzwsW5MWBojPCnrYqTSI/L2nkc55YcNUsUVip+2iC0YP6CtKqXdwCYBmn2te1BKiZ2eZdDsGc54W3NbsCaa4pQvl1ypXSQbcT7WxjdjvZOHWE2ZcIiT7lTBDojd/AeLwau11wM6D3BlmwkkAgK096g7HLTi3Kx5n4mg4C3r3Ubjvdzonsj1Js1DakQXwozP75F",
-  "mac": "Ri6iXO5GKk5B6YLPlwagn6taSG8ndFbABmKQr5cjKIo="
-}
+[
+  {
+    "type": "addon",
+    "name": "Elementum",
+    "version": "0.1.114",
+    "url": {
+      "android_arm": "https://www.mediafire.com/file/86ofx2xwkrq1g06/plugin.video.elementum-Android32.zip",
+      "windows_x86_64": "https://www.mediafire.com/file/8ygzn9r0jsb4dv4/plugin.video.elementum-Windows64.zip"
+    },
+    "category": "Filmes Series",
+    "repository": "Repositório Flixbox",
+    "icon": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
+    "fanart": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
+    "dependencies": [
+      "https://www.mediafire.com/file/dwjftzo2hbbzkr5/script.module.kodi-six.zip",
+      "https://www.mediafire.com/file/nhdrcbexdkb53e0/repository.elementumorg.zip",
+      "https://www.mediafire.com/file/ex5ygrzslcy61ya/script.module.requests.zip",
+      "https://www.mediafire.com/file/0q51x3dv5gke56v/script.module.idna.zip",
+      "https://www.mediafire.com/file/xgb7kujzsmx3lat/script.module.urllib3.zip",
+      "https://www.mediafire.com/file/2amkhz2c9vwgt1s/script.module.certifi.zip",
+      "https://www.mediafire.com/file/dzd7m0hssciaxx5/script.module.chardet.zip"
+    ]
+  },
+  {
+    "type": "addon",
+    "name": "Super Servido",
+    "version": "7.7.3.11",
+    "url": "https://github.com/boxxml/QkFTRUZMSVg/raw/refs/heads/main/addons/repository.superservidorbrazuca.zip",
+    "icon": "https://github.com/boxxml/QkFTRUZMSVg/blob/main/addons/icon.png?raw=true"
+  }
+]
