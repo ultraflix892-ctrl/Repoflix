@@ -6,7 +6,9 @@
     "url": {
       "android_arm": "https://www.mediafire.com/file/86ofx2xwkrq1g06/plugin.video.elementum-Android32.zip"
     },
-    "access": "public",
+    "access": "private",
+    "password_salt": "517ff931d8f394a19b553268a833e76b",
+    "password_hash": "d43848c7f051fff03980c5c1e800cc2be2a50627c5290cf06a1f49fa00769ccd",
     "category": "Filmes Series",
     "repository": "Repositório Flixbox",
     "icon": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
