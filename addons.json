@@ -7,8 +7,8 @@
       "android_arm": "https://www.mediafire.com/file/86ofx2xwkrq1g06/plugin.video.elementum-Android32.zip"
     },
     "access": "private",
-    "password_salt": "517ff931d8f394a19b553268a833e76b",
-    "password_hash": "d43848c7f051fff03980c5c1e800cc2be2a50627c5290cf06a1f49fa00769ccd",
+    "password_salt": "cb1dfd94c78c8d75b664123f01a93156",
+    "password_hash": "c4393b5788bcd7410509edfb00e4c3c5e4a5122b6e8b23da8a90d6edf9cc6c8f",
     "category": "Filmes Series",
     "repository": "Repositório Flixbox",
     "icon": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
@@ -28,9 +28,7 @@
     "name": "Super Servido",
     "version": "7.7.3.11",
     "url": "https://github.com/boxxml/QkFTRUZMSVg/raw/refs/heads/main/addons/repository.superservidorbrazuca.zip",
-    "access": "private",
-    "password_salt": "a9144e16d929ac4385efe295ec434520",
-    "password_hash": "6d87910b36456673a4c30686f0ce01bd4cee3da10b9f76263baba74f7dc38a19",
+    "access": "public",
     "icon": "https://github.com/boxxml/QkFTRUZMSVg/blob/main/addons/icon.png?raw=true"
   }
 ]
