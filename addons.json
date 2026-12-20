@@ -7,12 +7,15 @@
       "android_arm": "https://www.mediafire.com/file/86ofx2xwkrq1g06/plugin.video.elementum-Android32.zip"
     },
     "access": "private",
-    "password_salt": "cb1dfd94c78c8d75b664123f01a93156",
-    "password_hash": "c4393b5788bcd7410509edfb00e4c3c5e4a5122b6e8b23da8a90d6edf9cc6c8f",
+    "password_salt": "366bd9eeaa556e57876cca5a2ec8f62a",
+    "password_hash": "c47143ba862e185ee229a1922160c2ab42176153df09a6ceb8f67bcfbe7f0500",
+    "password_scheme": "pbkdf2_sha256_nfc",
+    "password_iterations": 200000,
     "category": "Filmes Series",
     "repository": "Repositório Flixbox",
     "icon": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
     "fanart": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
+    "description": "ewrerwer",
     "dependencies": [
       "https://www.mediafire.com/file/dwjftzo2hbbzkr5/script.module.kodi-six.zip",
       "https://www.mediafire.com/file/nhdrcbexdkb53e0/repository.elementumorg.zip",
