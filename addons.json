@@ -4,8 +4,8 @@
     "name": "Elementum",
     "version": "0.1.114",
     "url": {
-      "android_arm": "https://www.mediafire.com/file/86ofx2xwkrq1g06/plugin.video.elementum-Android32.zip",
-      "windows_x86_64": "https://www.mediafire.com/file/8ygzn9r0jsb4dv4/plugin.video.elementum-Windows64.zip",
+      "android_arm": "https://www.mediafire.com/file/uf87kq05locqe9a/plugin.video.elementum+Android32.zip",
+      "windows_x86_64": "https://www.mediafire.com/file/z57b99914m2l4kf/plugin.video.elementum+Windows+64.zip",
       "android_arm64": "https://www.mediafire.com/file/6f1llb2nmyalvnm/plugin.video.elementum-Android64.zip"
     },
     "category": "Filmes Series",
@@ -14,7 +14,6 @@
     "fanart": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
     "dependencies": [
       "https://www.mediafire.com/file/dwjftzo2hbbzkr5/script.module.kodi-six.zip",
-      "https://www.mediafire.com/file/nhdrcbexdkb53e0/repository.elementumorg.zip",
       "https://www.mediafire.com/file/ex5ygrzslcy61ya/script.module.requests.zip",
       "https://www.mediafire.com/file/0q51x3dv5gke56v/script.module.idna.zip",
       "https://www.mediafire.com/file/xgb7kujzsmx3lat/script.module.urllib3.zip",
