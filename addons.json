@@ -1,11 +1,11 @@
 [
   {
     "type": "addon",
-    "name": "Elementum",
+    "name": "Elementum", 
     "version": "0.1.114",
     "url": {
-      "android_arm": "https://www.mediafire.com/file/uf87kq05locqe9a/plugin.video.elementum+Android32.zip",
-      "windows_x86_64": "https://www.mediafire.com/file/z57b99914m2l4kf/plugin.video.elementum+Windows+64.zip",
+      "android_arm": "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/plugin.video.elementum+Android32.zip",
+      "windows_x86_64": "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/plugin.video.elementum%20Windows%2064.zip",
       "android_arm64": "https://www.mediafire.com/file/6f1llb2nmyalvnm/plugin.video.elementum-Android64.zip"
     },
     "category": "Filmes Series",
@@ -13,12 +13,12 @@
     "icon": "https://i.pinimg.com/1200x/d7/ca/33/d7ca33d67f4ecbc875fc620b8c64655a.jpg",
     "fanart": "https://i.pinimg.com/1200x/5f/ab/70/5fab70735dd60fd711096ac514d94436.jpg",
     "dependencies": [
-      "https://www.mediafire.com/file/dwjftzo2hbbzkr5/script.module.kodi-six.zip",
-      "https://www.mediafire.com/file/ex5ygrzslcy61ya/script.module.requests.zip",
-      "https://www.mediafire.com/file/0q51x3dv5gke56v/script.module.idna.zip",
-      "https://www.mediafire.com/file/xgb7kujzsmx3lat/script.module.urllib3.zip",
-      "https://www.mediafire.com/file/2amkhz2c9vwgt1s/script.module.certifi.zip",
-      "https://www.mediafire.com/file/dzd7m0hssciaxx5/script.module.chardet.zip"
+      "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/script.module.kodi-six.zip",
+      "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/script.module.requests.zip",
+      "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/script.module.idna.zip",
+      "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/script.module.urllib3.zip",
+      "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/script.module.certifi.zip",
+      "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/script.module.chardet.zip"
     ]
   },
   {
