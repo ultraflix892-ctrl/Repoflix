@@ -1,7 +1,7 @@
 [
   {
     "type": "addon",
-    "name": "Elementum", 
+    "name": "Elementum Lite", 
     "version": "0.1.114",
     "url": {
       "android_arm": "https://github.com/ultraflix892-ctrl/Repoflix/raw/refs/heads/main/Elementum_Android32.zip",
