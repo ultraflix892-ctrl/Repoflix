@@ -3,9 +3,9 @@
     <category label="30000">
         
         <setting label="30603" type="lsep" />
-        <setting id="greeting_enabled" label="30587" type="bool" default="true" />
+        <setting id="greeting_enabled" label="30587" type="bool" default="false" />
         <setting id="skip_burst_search" label="30559" type="bool" default="true" />
-        <setting id="skip_repository_search" label="30688" type="bool" default="false" />
+        <setting id="skip_repository_search" label="30688" type="bool" default="true" />
         <setting id="startup_delay" label="30669" type="slider" option="int" range="0,1,180" default="0" />
         <setting id="preload_timeout" label="30602" type="slider" option="int" range="1,1,120" default="1" />
         <setting id="binary_platform" label="30611" type="select" values="Auto|android_arm|android_arm64|android_x86|android_x64|linux_armv6|linux_armv7|linux_armv7_softfp|linux_arm64|linux_x86|linux_x64|darwin_x86|darwin_x64|darwin_arm64|windows_x86|windows_x64" default="Auto" />
@@ -89,7 +89,7 @@
     <category label="30326">
         
         <setting label="30000" type="lsep" />
-        <setting id="library_enabled" type="bool" label="30585" default="true" />
+        <setting id="library_enabled" type="bool" label="30585" default="false" />
         <setting id="info_30586" type="text" label="30586" enable="false" />
 
         
