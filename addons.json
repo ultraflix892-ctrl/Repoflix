@@ -1,14 +1,25 @@
 [
   {
-    "name": "vkkodi",
+    "name": ".kodiloucos_brasil",
     "type": "addon",
-    "version": "3.32",
-    "category": "repositorio",
-    "url": "https://raw.githubusercontent.com/ultraflix892-ctrl/Repoflix/main/addons/vkkodi.repo-3.32.zip",
+    "version": "1.2.7",
+    "category": "video",
+    "url": "https://raw.githubusercontent.com/ultraflix892-ctrl/Repoflix/main/addons/plugin.video.kodiloucos_brasil-1.2.7__1_.zip",
     "icon": "icon.png",
     "fanart": "fanart.jpg",
     "dependencies": [
-      "xbmc.addon"
+      "script.module.six",
+      "script.module.kodi-six",
+      "script.module.resolveurl",
+      "script.module.requests",
+      "script.module.websocket",
+      "script.module.youtube.dl",
+      "plugin.video.youtube",
+      "script.module.dateutil",
+      "script.module.urlresolver",
+      "script.module.cloudscraper",
+      "script.module.inputstreamhelper",
+      "script.module.slproxy"
     ]
   },
   {
