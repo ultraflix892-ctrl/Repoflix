@@ -1,17 +1,5 @@
 [
   {
-    "name": "embycon",
-    "type": "addon",
-    "version": "0.0.2",
-    "category": "repositorio",
-    "url": "https://raw.githubusercontent.com/ultraflix892-ctrl/Repoflix/main/addons/repository.embycon.zip",
-    "icon": "resources/icon.png",
-    "fanart": "resources/fanart.jpg",
-    "dependencies": [
-      "xbmc.addon"
-    ]
-  },
-  {
     "type": "addon",
     "name": "Elementum Lite",
     "version": "0.1.114",
