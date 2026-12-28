@@ -1,5 +1,17 @@
 [
   {
+    "name": "vkkodi",
+    "type": "addon",
+    "version": "3.32",
+    "category": "repositorio",
+    "url": "https://raw.githubusercontent.com/ultraflix892-ctrl/Repoflix/main/addons/vkkodi.repo-3.32.zip",
+    "icon": "icon.png",
+    "fanart": "fanart.jpg",
+    "dependencies": [
+      "xbmc.addon"
+    ]
+  },
+  {
     "type": "addon",
     "name": "Elementum Lite",
     "version": "0.1.114",
